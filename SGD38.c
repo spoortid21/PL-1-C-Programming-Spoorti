@@ -2,6 +2,7 @@
 Write a program to declare a pointer, initialize it with the address of an integer variable, and display the value and address of the variable using both the variable and the pointer.
 Solution: Pointer
 */
+
 #include <stdio.h>
 
 int main()
