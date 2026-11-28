@@ -31,7 +31,7 @@ int main()
     }
 
     // Write student details into file
-    fprintf(fp,"Roll Number: %d\n", roll_no); 
+ fprintf(fp,"Roll Number: %d\n", roll_no); 
     fprintf(fp, "Name: %s\n", name);
     fprintf(fp, "Marks: %.2f\n", marks);
 
@@ -50,7 +50,7 @@ int main()
     }
 
     // Display stored data
-    printf("\n----- Student Details -----\n");
+printf("\n----- Student Details -----\n");
 
     while ((roll_no = fgetc(fp)) != EOF)
     {
