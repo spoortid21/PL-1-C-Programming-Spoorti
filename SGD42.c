@@ -1,4 +1,4 @@
-/*Program (42) → Write a program to count the number of lines in a text file.
+/*Program (42) -> Write a program to count the number of lines in a text file.
 
 Solution: File Handling
 */
