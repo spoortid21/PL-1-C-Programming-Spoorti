@@ -1,5 +1,8 @@
-/*Program (40)-> Write a program to exchange the values of two variables using call by reference.
-Solution: Pointer – Call by reference
+/*
+Program (40) ->
+Write a program to exchange the values of two variables
+using call by reference.
+Solution: Pointer - Call by reference
 */
 
 #include <stdio.h>
@@ -7,16 +10,16 @@ Solution: Pointer – Call by reference
 // Function to exchange values using pointers
 void fun_swap(int *a, int *b)
 {
-    int temp;
+    int temp;    // Declare a temporary variable
 
-    temp = *a;
-    *a = *b;
-    *b = temp;
+    temp = *a;   // Store the value of first variable
+    *a = *b;     // Assign second variable's value to first
+    *b = temp;   // Assign temporary value to second variable
 }
 
 int main()
 {
-    int num1, num2;
+    int num1, num2;   // Declare two integer variables
 
     // Accept values from the user
     printf("Enter first number: ");
